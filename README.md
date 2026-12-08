@@ -17,7 +17,7 @@
 
 - 🎓 Georgia Tech CS, specializing in AI (graduate student)
 - 🌱 Currently learning Data Science and Machine Learning
-- 🛠️ Projects live at (https://dot2note.github.io/)
+- 🛠️ Projects live at [Dot2Note](https://dot2note.github.io/)
 
 ## What I'm making
 
@@ -26,7 +26,7 @@
 | ✍️ Writing | Tech blogs on [Medium](https://juninguyen.medium.com/) |
 | 🎬 Teaching | Tutorials on [codingAt3AM](https://www.youtube.com/@codingAt3AM) |
 | ⚙️ Building | [Etsy Digital Products](https://www.etsy.com/shop/Dot2Note) |
-| 📦 Selling | Template projects on [Gumroad](https://codingleaf.gumroad.com/) |
+| 📦 Selling | Template projects on [codingLEAF](https://codingleaf.gumroad.com/) |
 | 🤝 Freelancing | On [Fiverr](https://www.fiverr.com/juninguyen) |
 
 ## Latest posts
