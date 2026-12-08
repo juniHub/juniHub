@@ -4,7 +4,7 @@
 </picture>
 
 <h1 align="center">Hi 👋, I'm Juni Nguyen</h1>
-<p align="center"><b>Software Developer/ AI Researcher.</b><br>Curious soul and a mom in Tech.</p>
+<p align="center"><b>Software Developer/ AI Researcher.</b><br>CS grad student and a mom in Tech.</p>
 
 <p align="center">
   <a href="https://dot2note.github.io/">Portfolio</a> ·
