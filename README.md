@@ -7,18 +7,17 @@
 <p align="center"><b>Software Developer/ AI Researcher.</b><br>Curious soul and a mom in Tech.</p>
 
 <p align="center">
-  <a href="https://juninguyen.tech/">Portfolio</a> ·
+  <a href="https://dot2note.github.io/">Portfolio</a> ·
   <a href="https://juninguyen.medium.com/">Medium</a> ·
   <a href="https://www.youtube.com/@codingAt3AM">YouTube</a> ·
   <a href="https://linkedin.com/in/juninguyen/">LinkedIn</a> ·
-  <a href="https://twitter.com/helloJuniNguyen">Twitter</a>
 </p>
 
 ## About
 
 - 🎓 Georgia Tech CS, specializing in AI (graduate student)
 - 🌱 Currently learning Data Science and Machine Learning
-- 🛠️ Projects live at [juninguyen.tech](https://juninguyen.tech/)
+- 🛠️ Projects live at [https://dot2note.github.io/])
 
 ## What I'm making
 
@@ -26,7 +25,7 @@
 |---|---|
 | ✍️ Writing | Tech blogs on [Medium](https://juninguyen.medium.com/) |
 | 🎬 Teaching | Tutorials on [codingAt3AM](https://www.youtube.com/@codingAt3AM) |
-| ⚙️ Building | [Generator web apps](https://www.juninguyen.tech/generators) |
+| ⚙️ Building | [Etsy Digital Products](https://www.etsy.com/shop/Dot2Note) |
 | 📦 Selling | Template projects on [Gumroad](https://codingleaf.gumroad.com/) |
 | 🤝 Freelancing | On [Fiverr](https://www.fiverr.com/juninguyen) |
 
