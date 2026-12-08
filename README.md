@@ -17,7 +17,7 @@
 
 - 🎓 Georgia Tech CS, specializing in AI (graduate student)
 - 🌱 Currently learning Data Science and Machine Learning
-- 🛠️ Projects live at [https://dot2note.github.io/])
+- 🛠️ Projects live at (https://dot2note.github.io/)
 
 ## What I'm making
 
