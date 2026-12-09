@@ -48,9 +48,6 @@
 [CodePen](https://codepen.io/junihub) ·
 [CodeSandbox](https://codesandbox.io/u/junihub) ·
 [DEV](https://dev.to/hellojuninguyen) ·
-[Behance](https://www.behance.net/hellojuninguyen) ·
-[iStock](https://www.istockphoto.com/portfolio/JuniNguyen) ·
-[Facebook](https://fb.com/hellojuninguyen/)
 
 <p>
   <a href="https://www.buymeacoffee.com/hellojuninguyen"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="44" alt="Buy me a coffee"></a>
